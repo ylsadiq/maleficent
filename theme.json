@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "settings": {
+    "spacing": {
+      "padding": true,
+      "margin": true,
+      "blockGap": true
+    }
+  },
+     "styles": {
+    "spacing": {
+      "blockGap": "0"
+    }
+  }
+}

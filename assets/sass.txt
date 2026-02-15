@@ -1,0 +1,3 @@
+sass --watch "C:\Users\Salim Rana\Dropbox\WebLearn-Course\exdos\assets\scss\main.scss":"C:\Users\Salim Rana\Dropbox\WebLearn-Course\exdos\assets\css\style.css"
+sass --watch "C:/Users/User/Local Sites/classictheme/app/public/wp-content/themes/maleficent/assets/scss/main.scss":"\
+C:/Users/User/Local Sites/classictheme/app/public/wp-content/themes/maleficent/assets/css/maleficent-core.css"
